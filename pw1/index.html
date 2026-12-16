@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мої топ-3 міста світу | Global Adventures Blog</title>
+    <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Подорожі дружби: три міста, у які хочеться повернутися</h1>
+        <p>Один рюкзак на двох, загублена мапа і суперечка, де найсмачніша кава. З друзями навіть пересадка стає пригодою.</p>
+    </header>
+
+    <nav aria-label="Головне меню">
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="index.html#cities">Міста</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+            <li><a href="index.html#subscribe">Підписка</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="cities">
+            <h2>Мої топ-3 міста світу <span role="img" aria-label="земна куля">🌍</span></h2>
+            <p>Оберіть місто, щоб прочитати його історію.</p>
+            <div id="photo-gallery">
+                <ul>
+                    <li><a href="lviv.html">
+                        <figure>
+                            <img src="img/lviv-tower.svg" alt="Ілюстрація: вежа львівської ратуші серед кольорових будинків" width="600" height="400">
+                            <figcaption>Львів: місто, що пахне кавою</figcaption>
+                        </figure>
+                    </a></li>
+                    <li><a href="krakow.html">
+                        <figure>
+                            <img src="img/krakow-square.svg" alt="Ілюстрація: торгові ряди з арками на краківській площі" width="600" height="400">
+                            <figcaption>Краків: мелодія, яка обривається</figcaption>
+                        </figure>
+                    </a></li>
+                    <li><a href="prague.html">
+                        <figure>
+                            <img src="img/prague-bridge.svg" alt="Ілюстрація: кам’яний міст зі статуями над річкою у Празі" width="600" height="400">
+                            <figcaption>Прага: міст до світанку</figcaption>
+                        </figure>
+                    </a></li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Про блог</h2>
+            <p>Global Adventures Blog – це щоденник подорожей нашої компанії. Тут немає рейтингів і порад «що встигнути за день». Є вулиці, страви та історії, які ми згадуємо найчастіше.</p>
+        </section>
+
+        <section id="subscribe">
+            <h2>Підписка на новини <span role="img" aria-label="конверт">✉️</span></h2>
+            <form action="#" method="post" data-message="Дякуємо! Ви підписалися на оновлення блогу.">
+                <label for="sub-email">Електронна пошта</label>
+                <input type="email" id="sub-email" name="email" placeholder="name@example.com" autocomplete="email" required>
+                <p>
+                    <input type="checkbox" id="sub-agree" name="agree" value="yes" required>
+                    <label for="sub-agree">Погоджуюся отримувати листи з новинами блогу</label>
+                </p>
+                <button type="submit">Підписатися</button>
+                <p class="form-message" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <nav aria-label="Корисні посилання">
+            <ul>
+                <li><a href="#">Про нас</a></li>
+                <li><a href="#">Політика конфіденційності</a></li>
+                <li><a href="#">Умови використання</a></li>
+                <li><a href="../index.html">Список робіт</a></li>
+            </ul>
+        </nav>
+        <div class="social-media">
+            <a href="#"><img src="img/faceblock.svg" alt="Faceblock" width="32" height="32"></a>
+            <a href="#"><img src="img/tweety.svg" alt="Tweety" width="32" height="32"></a>
+            <a href="#"><img src="img/instadrama.svg" alt="Instadrama" width="32" height="32"></a>
+        </div>
+        <p>Маєте запитання? <a href="contact.html">Напишіть нам</a></p>
+        <p>&copy; 2026 Старовецький Маркіян Adventures Blog</p>
+    </footer>
+    <script src="js/form.js"></script>
+</body>
+</html>

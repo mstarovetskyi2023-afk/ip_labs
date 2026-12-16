@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <circle cx="16" cy="16" r="15" fill="#1d3b45"/><g fill="#fff" transform="translate(5.6 5.6) scale(.65)"><path d="M16 5a8 8 0 0 1 8 8c0 6-8 14-8 14s-8-8-8-14a8 8 0 0 1 8-8z"/><circle cx="16" cy="13" r="3" fill="#1d3b45"/></g>
+</svg>

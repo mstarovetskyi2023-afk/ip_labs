@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuftly – care for cats and dogs</title>
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Макет: Landing Page UI Kit, фрейм Pets 1280px (варіант 2) -->
+    <header class="top-bar">
+        <a class="logo" href="index.html"><img src="assets/logo.svg" alt="" width="35" height="35"> Tuftly</a>
+        <nav class="top-nav" aria-label="Main">
+            <a href="#contact">Sign in</a>
+            <a class="button button-small" href="#services">Join us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Happy odd animals</h1>
+            <p>Food, check-ups and haircuts for cats and dogs, all under one roof and at their own pace.</p>
+            <a class="button" href="#contact">Book a visit</a>
+        </section>
+
+        <section class="video" aria-label="Video about the first visit">
+            <div class="video-frame">
+                <video id="visit-video" poster="assets/poster.svg" preload="metadata" playsinline width="765" height="460">
+                    <source src="assets/visit.mp4" type="video/mp4">
+                </video>
+                <button type="button" id="play-button" aria-label="Play video"><img src="assets/play.svg" alt="" width="80" height="80"></button>
+            </div>
+        </section>
+
+        <section class="logos" aria-label="Our partners">
+            <ul>
+                <li>Barkline</li>
+                <li>Mewto</li>
+                <li>Oatpaw</li>
+                <li>Fetch&amp;Co</li>
+                <li>Whiskery</li>
+                <li>Nosework</li>
+                <li>Pawsmith</li>
+                <li>Tailwind Vet</li>
+                <li>Kibbly</li>
+                <li>Good Burrow</li>
+            </ul>
+        </section>
+
+        <section class="features" id="services" aria-label="Services">
+            <ul class="cards">
+                <li class="card">
+                    <img src="assets/icon-food.svg" alt="" width="70" height="70">
+                    <div class="card-text">
+                        <h2>Meal plans</h2>
+                        <p>Portions worked out for age, weight and appetite.</p>
+                    </div>
+                </li>
+                <li class="card">
+                    <img src="assets/icon-toys.svg" alt="" width="70" height="70">
+                    <div class="card-text">
+                        <h2>Toy library</h2>
+                        <p>Borrow a toy, bring it back chewed, take another.</p>
+                    </div>
+                </li>
+                <li class="card">
+                    <img src="assets/icon-vet.svg" alt="" width="70" height="70">
+                    <div class="card-text">
+                        <h2>Vet check-ups</h2>
+                        <p>A calm room, one doctor and no rush at all.</p>
+                    </div>
+                </li>
+                <li class="card">
+                    <img src="assets/icon-groom.svg" alt="" width="70" height="70">
+                    <div class="card-text">
+                        <h2>Gentle grooming</h2>
+                        <p>Brush, bath and claws, with breaks for treats.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="feedback" aria-label="Feedback">
+            <img src="assets/quote.svg" alt="" width="62" height="46">
+            <blockquote>
+                <p>My cat hides from everyone, even from my sister. At Tuftly she walked out of the carrier by herself, sniffed the doctor and fell asleep on the scales.</p>
+            </blockquote>
+            <p>Olena, owner of Marble</p>
+        </section>
+
+        <section class="cta" id="contact">
+            <h2>Come say hello</h2>
+            <p>Tell us who is coming and we will find a quiet hour for you.</p>
+            <a class="button" href="mailto:hello@tuftly.example">Write to us</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="logo" href="index.html"><img src="assets/logo.svg" alt="" width="35" height="35"> Tuftly</a>
+        <ul class="footer-links">
+            <li>&copy; Старовецький Маркіян, 2026</li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="../index.html">Список робіт</a></li>
+        </ul>
+        <ul class="footer-icons">
+            <li><a href="mailto:hello@tuftly.example"><img src="assets/mail.svg" alt="Email" width="30" height="30"></a></li>
+            <li><a href="#"><img src="assets/phone.svg" alt="Phone" width="30" height="30"></a></li>
+            <li><a href="#"><img src="assets/pin.svg" alt="Address" width="30" height="30"></a></li>
+        </ul>
+    </footer>
+
+    <script>
+        const video = document.getElementById("visit-video");
+        const playButton = document.getElementById("play-button");
+
+        playButton.addEventListener("click", () => {
+            playButton.hidden = true;
+            video.controls = true;
+            video.play();
+        });
+    </script>
+</body>
+</html>

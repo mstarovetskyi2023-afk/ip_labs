@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="World Trivia: short questions about science, history and nature">
+    <title>World Trivia</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="visually-hidden" href="#main">Skip to main content</a>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section id="home">
+            <h1>World Trivia</h1>
+            <p>Five minutes, one good question and an answer worth retelling. We collect facts about science, history and nature, and turn them into quizzes for classes, teams and families.</p>
+        </section>
+
+        <section id="trivia">
+            <h2>Trivia</h2>
+            <div class="trivia-list">
+                <article class="trivia-item">
+                    <img src="img/octopus.svg" alt="Cartoon of a pink octopus" width="300" height="200">
+                    <div>
+                        <h3>How many hearts does an octopus have?</h3>
+                        <p>Three. Two of them move blood through the gills, and the third serves the rest of the body.</p>
+                    </div>
+                </article>
+                <article class="trivia-item">
+                    <img src="img/venus.svg" alt="Cartoon of Venus among stars" width="300" height="200">
+                    <div>
+                        <h3>Where is a day longer than a year?</h3>
+                        <p>On Venus. It takes about 243 Earth days to spin once, but only about 225 to go around the Sun.</p>
+                    </div>
+                </article>
+                <article class="trivia-item">
+                    <img src="img/banana.svg" alt="Cartoon of a ripe banana" width="300" height="200">
+                    <div>
+                        <h3>Which of these is a berry: banana or strawberry?</h3>
+                        <p>The banana. In botany a berry grows from a single ovary, and a strawberry does not.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="categories">
+            <h2>Categories</h2>
+            <ul class="category-list">
+                <li><a href="#trivia">Science</a></li>
+                <li><a href="#trivia">History</a></li>
+                <li><a href="#trivia">Geography</a></li>
+                <li><a href="#trivia">Nature</a></li>
+                <li><a href="#trivia">Space</a></li>
+            </ul>
+        </section>
+
+        <section id="scores">
+            <h2>Scores</h2>
+            <div class="table-wrap" tabindex="0" role="region" aria-label="Table of top scores">
+                <table>
+                    <caption class="visually-hidden">Top five players in December 2026</caption>
+                    <thead>
+                        <tr><th scope="col">Rank</th><th scope="col">Name</th><th scope="col">Score</th><th scope="col">Country</th><th scope="col">Category</th><th scope="col">Date</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>Marta K.</td><td>980</td><td>Ukraine</td><td>Science</td><td>2026-12-10</td></tr>
+                        <tr><td>2</td><td>Jonas B.</td><td>945</td><td>Germany</td><td>History</td><td>2026-12-08</td></tr>
+                        <tr><td>3</td><td>Aiko T.</td><td>910</td><td>Japan</td><td>Geography</td><td>2026-12-11</td></tr>
+                        <tr><td>4</td><td>Lucía R.</td><td>875</td><td>Spain</td><td>Nature</td><td>2026-12-05</td></tr>
+                        <tr><td>5</td><td>Petro S.</td><td>860</td><td>Ukraine</td><td>Space</td><td>2026-12-09</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="subscribe">
+            <h2>Subscribe</h2>
+            <p>Get one puzzle every morning.</p>
+            <button type="button" class="subscribe-button" id="subscribe-button">Subscribe to Puzzle of the Day</button>
+            <p id="subscribe-message" role="status"></p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Found a mistake or have a question for the next quiz? Write to us.</p>
+            <form id="contact-form" action="#" method="post">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                <button type="submit">Send message</button>
+                <p id="contact-message" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 World Trivia. Старовецький Маркіян. <a href="../index.html">Список робіт</a></p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

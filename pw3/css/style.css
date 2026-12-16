@@ -1,0 +1,250 @@
+/* Сторінка */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* Текст лише для програм екранного доступу; посилання з'являється при фокусі */
+.visually-hidden:not(:focus) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+:focus-visible {
+    outline: 3px solid #f5a623;
+    outline-offset: 2px;
+}
+
+/* Шапка та меню */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #333;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+nav li {
+    margin: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Секції */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section {
+    margin: 20px 0;
+    padding: 20px;
+    background-color: white;
+    scroll-margin-top: 60px;
+}
+
+h1,
+h2 {
+    margin-top: 0;
+    color: #0654b3;
+}
+
+#home {
+    line-height: 1.6;
+}
+
+#home h1 {
+    font-size: 40px;
+    line-height: 1.2;
+}
+
+/* Trivia */
+.trivia-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    line-height: 1.5;
+}
+
+.trivia-item + .trivia-item {
+    border-top: 1px solid #ddd;
+}
+
+.trivia-item img {
+    flex-shrink: 0;
+    width: 150px;
+    height: auto;
+    margin-right: 20px;
+    border-radius: 5px;
+}
+
+.trivia-item h3 {
+    margin: 0 0 8px;
+}
+
+.trivia-item p {
+    margin: 0;
+}
+
+/* Categories */
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.category-list a {
+    display: block;
+    padding: 8px 16px;
+    border: 1px solid #0654b3;
+    border-radius: 5px;
+    color: #0654b3;
+    text-decoration: none;
+}
+
+.category-list a:hover {
+    color: white;
+    background-color: #0654b3;
+}
+
+/* Scores */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    color: white;
+    background-color: #333;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f4f4;
+}
+
+/* Кнопки */
+button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    font: inherit;
+    font-weight: bold;
+    color: white;
+    background-color: #0654b3;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #043a7d;
+}
+
+.subscribe-button {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* Contact */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+}
+
+label {
+    margin-top: 10px;
+}
+
+input,
+textarea {
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px solid #767676;
+    border-radius: 5px;
+    font: inherit;
+}
+
+form button {
+    align-self: flex-start;
+    margin-top: 20px;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    color: white;
+    background-color: #333;
+}
+
+footer a {
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .trivia-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .trivia-item img {
+        margin-bottom: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .subscribe-button {
+        animation: none;
+    }
+}

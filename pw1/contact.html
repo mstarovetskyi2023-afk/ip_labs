@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти | Global Adventures Blog</title>
+    <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Контакти <span role="img" aria-label="бульбашка з текстом">💬</span></h1>
+        <p>Розкажіть про своє улюблене місто або запитайте про наші маршрути.</p>
+    </header>
+
+    <nav aria-label="Головне меню">
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="index.html#cities">Міста</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+            <li><a href="index.html#subscribe">Підписка</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Напишіть нам</h2>
+            <form action="#" method="post" data-message="Дякуємо! Повідомлення перевірено.">
+                <label for="name">Ім’я</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+
+                <label for="email">Електронна пошта</label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+
+                <label for="subject">Тема повідомлення</label>
+                <input type="text" id="subject" name="subject" required>
+
+                <label for="message">Повідомлення</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+
+                <button type="submit">Надіслати</button>
+                <p class="form-message" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <nav aria-label="Корисні посилання">
+            <ul>
+                <li><a href="#">Про нас</a></li>
+                <li><a href="#">Політика конфіденційності</a></li>
+                <li><a href="#">Умови використання</a></li>
+                <li><a href="../index.html">Список робіт</a></li>
+            </ul>
+        </nav>
+        <div class="social-media">
+            <a href="#"><img src="img/faceblock.svg" alt="Faceblock" width="32" height="32"></a>
+            <a href="#"><img src="img/tweety.svg" alt="Tweety" width="32" height="32"></a>
+            <a href="#"><img src="img/instadrama.svg" alt="Instadrama" width="32" height="32"></a>
+        </div>
+        <p>Маєте запитання? <a href="contact.html">Напишіть нам</a></p>
+        <p>&copy; 2026 Старовецький Маркіян Adventures Blog</p>
+    </footer>
+    <script src="js/form.js"></script>
+</body>
+</html>
