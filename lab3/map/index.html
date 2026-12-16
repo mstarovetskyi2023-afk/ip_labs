@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Музеї та театри Львова</title>
+    <link rel="stylesheet" href="leaflet/leaflet.css">
+    <style>
+        html, body, #map { height: 100%; margin: 0; }
+    </style>
+</head>
+<body>
+    <div id="map"></div>
+    <script src="leaflet/leaflet.js"></script>
+    <script>
+        // Координати наближені, з точністю до будівлі або кварталу
+        const museums = [
+            ["Львівський історичний музей", "пл. Ринок, 6", 49.8422, 24.0328],
+            ["Національний музей ім. Андрея Шептицького", "просп. Свободи, 20", 49.8430, 24.0279],
+            ["Музей етнографії та художнього промислу", "пл. Ринок, 10", 49.8417, 24.0328],
+            ["Державний природознавчий музей", "вул. Театральна, 18", 49.8425, 24.0291],
+            ["Музей скла", "пл. Ринок, 2", 49.8426, 24.0324]
+        ];
+        const theatres = [
+            ["Львівська національна опера", "просп. Свободи, 28", 49.8440, 24.0262],
+            ["Театр ім. Марії Заньковецької", "вул. Лесі Українки, 1", 49.8441, 24.0276],
+            ["Театр ім. Леся Курбаса", "вул. Леся Курбаса, 3", 49.8420, 24.0256],
+            ["Театр ляльок", "пл. Данила Галицького, 1", 49.8444, 24.0310],
+            ["Театр Лесі Українки", "вул. Городоцька, 36", 49.8420, 24.0162]
+        ];
+
+        function createLayer(places, color) {
+            return L.layerGroup(places.map(([name, address, lat, lng]) =>
+                L.circleMarker([lat, lng], { radius: 9, color: "#ffffff", weight: 2, fillColor: color, fillOpacity: 1 })
+                    .bindPopup(`<strong>${name}</strong><br>${address}`)
+                    .bindTooltip(name)
+            ));
+        }
+
+        const museumLayer = createLayer(museums, "#0b4f6c");
+        const theatreLayer = createLayer(theatres, "#a8324a");
+
+        const map = L.map("map", { layers: [museumLayer, theatreLayer] }).setView([49.8427, 24.0255], 15);
+        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+            maxZoom: 19,
+            attribution: "&copy; OpenStreetMap contributors"
+        }).addTo(map);
+        L.control.layers(null, { "Музеї": museumLayer, "Театри": theatreLayer }, { collapsed: false }).addTo(map);
+    </script>
+</body>
+</html>

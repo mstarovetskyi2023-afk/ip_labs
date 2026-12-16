@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №3 – графіка та мультимедіа</title>
+</head>
+<body>
+    <header>
+        <h1>ІТ коледж Львівської політехніки</h1>
+    </header>
+
+    <main>
+        <section>
+            <!-- Логотип з офіційного каналу коледжу; якщо він недоступний, показується запасний -->
+            <img src="https://yt3.googleusercontent.com/jEoYaqGyXAeseA-oWDeiFfabOefXfwIS3ipRoSCS699-MdH-ed2QQwE4FmPMPtUYFXF-RYRWLw=s160-c-k-c0x00ffffff-no-rj"
+                alt="Логотип коледжу" height="300" onerror="this.onerror=null; this.src='img/logo.svg'">
+        </section>
+
+        <section>
+            <p>Канал коледжу: новини, розповіді про спеціальності та студентське життя.</p>
+            <a href="https://www.youtube.com/@itcollegelviv" target="_blank" rel="noopener"><button type="button">Підписатися</button></a>
+        </section>
+
+        <section>
+            <h2>Відео</h2>
+            <video controls width="80%" height="540" poster="img/poster.svg" preload="metadata">
+                <source src="media/video.mp4" type="video/mp4">
+                <p>Браузер не підтримує відео. <a href="media/video.mp4">Завантажити файл</a></p>
+            </video>
+        </section>
+
+        <section>
+            <h2>Аудіо</h2>
+            <audio controls>
+                <source src="media/audio.mp3" type="audio/mpeg">
+                <p>Браузер не підтримує аудіо. <a href="media/audio.mp3">Завантажити файл</a></p>
+            </audio>
+        </section>
+
+        <section>
+            <h2>Навчання в коледжі</h2>
+            <iframe width="640" height="360" title="Відео про навчання в коледжі"
+                src="https://www.youtube.com/embed/PWPJxbaM7Fc"
+                allow="fullscreen" allowfullscreen loading="lazy"></iframe>
+        </section>
+
+        <section>
+            <h2>Музеї та театри Львова</h2>
+            <iframe src="map/index.html" width="640" height="480"
+                title="Карта: музеї та театри Львова" loading="lazy"></iframe>
+        </section>
+    </main>
+
+    <aside>
+        <h2>Спеціальності та освітні програми</h2>
+        <ul>
+            <li>
+                <a href="https://www.youtube.com/watch?v=PWPJxbaM7Fc" target="_blank" rel="noopener">
+                    <img src="https://i.ytimg.com/vi/PWPJxbaM7Fc/mqdefault.jpg" alt="Прев’ю відео" width="160" height="90">
+                    <p>Подкаст: інжиніринг та програмування в інфокомунікаціях</p>
+                </a>
+            </li>
+            <li>
+                <a href="https://www.youtube.com/watch?v=FpasJTY_HAA" target="_blank" rel="noopener">
+                    <img src="https://i.ytimg.com/vi/FpasJTY_HAA/mqdefault.jpg" alt="Прев’ю відео" width="160" height="90">
+                    <p>Подкаст: психологія та підготовка до іспитів</p>
+                </a>
+            </li>
+            <li>
+                <a href="https://www.youtube.com/watch?v=QqxRsF56nLQ" target="_blank" rel="noopener">
+                    <img src="https://i.ytimg.com/vi/QqxRsF56nLQ/mqdefault.jpg" alt="Прев’ю відео" width="160" height="90">
+                    <p>Подкаст для абітурієнтів</p>
+                </a>
+            </li>
+            <li>
+                <a href="https://www.youtube.com/watch?v=awIV0TBcqng" target="_blank" rel="noopener">
+                    <img src="https://i.ytimg.com/vi/awIV0TBcqng/mqdefault.jpg" alt="Прев’ю відео" width="160" height="90">
+                    <p>172: інфокомунікаційна інженерія та мережна безпека</p>
+                </a>
+            </li>
+            <li>
+                <a href="https://www.youtube.com/watch?v=Z2h_D_rp8XA" target="_blank" rel="noopener">
+                    <img src="https://i.ytimg.com/vi/Z2h_D_rp8XA/mqdefault.jpg" alt="Прев’ю відео" width="160" height="90">
+                    <p>День відкритих дверей коледжу</p>
+                </a>
+            </li>
+        </ul>
+    </aside>
+
+    <footer>
+        <p>&copy; 2026 Старовецький Маркіян. <a href="../index.html">Список робіт</a></p>
+    </footer>
+</body>
+</html>

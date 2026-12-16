@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Rubik", Arial, sans-serif;
+    line-height: 1.45;
+    color: #1c2b27;
+    background-color: #ffffff;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ===== Header, події ===== */
+#events_container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 32px 20px;
+    background-color: #0b2823;
+    color: #ffffff;
+}
+
+#events_container h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+#events_container ul {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#events_container li {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 12px;
+    border-top: 3px solid #c2d62e;
+}
+
+#events_container time {
+    color: #c2d62e;
+}
+
+/* ===== Новини ===== */
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px 60px;
+}
+
+.news-title {
+    margin: 0 0 28px;
+    text-align: center;
+    font-size: 30px;
+    color: #12433a;
+}
+
+.news-title a {
+    border-bottom: 3px solid #c2d62e;
+}
+
+/* Mobile (до 767px): 1 колонка */
+.news-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.news-card {
+    position: relative;
+    overflow: hidden;
+    background-color: #eaf0ee;
+    animation: fade-up 0.6s ease-out both;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.news-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(11, 40, 35, 0.2);
+}
+
+.news-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s;
+}
+
+.news-card:hover img {
+    transform: scale(1.05);
+}
+
+.news-card time {
+    position: relative;
+    display: inline-block;
+    margin-top: -14px;
+    padding: 4px 10px;
+    font-size: 13px;
+    background-color: #0b2823;
+    color: #ffffff;
+}
+
+.news-card h3 {
+    margin: 0;
+    padding: 12px 16px 20px;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.news-card a:hover,
+.news-card a:focus-visible {
+    text-decoration: underline;
+}
+
+/* Tablet (768px – 1023px): 2 колонки */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Tablet і desktop: події в рядок */
+@media (min-width: 768px) {
+    #events_container ul {
+        flex-direction: row;
+        gap: 24px;
+    }
+}
+
+/* Desktop (від 1024px): 4 колонки */
+@media (min-width: 1024px) {
+    .news-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    #events_container {
+        padding: 40px 60px;
+    }
+}
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}

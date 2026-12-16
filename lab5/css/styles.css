@@ -1,0 +1,47 @@
+/* Загальні правила */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Rubik", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #1c2b27;
+    background-color: #ffffff;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Логотипи підрозділів */
+#logos_container {
+    padding: 36px 24px;
+    text-align: center;
+    background-color: #dfe8e4;
+}
+
+#logos_container li {
+    display: inline-block;
+    margin: 12px 24px;
+}
+
+#logos_container img {
+    display: block;
+    border: 2px solid transparent;
+    border-radius: 10px;
+}
+
+#logos_container a:hover img,
+#logos_container a:focus-visible img {
+    border-color: #12433a;
+}
